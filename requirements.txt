@@ -1,0 +1,43 @@
+# ==========================================
+# 1. API Serving & Web Framework
+# ==========================================
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.7.4
+pydantic-settings==2.3.4
+
+# ==========================================
+# 2. Core RAG & LLM Orchestration
+# ==========================================
+langchain==0.2.6
+langchain-core==0.2.10
+langchain-community==0.2.6
+langchain-text-splitters==0.2.2
+langchain-google-genai==1.0.6
+google-generativeai==0.5.4
+
+# ==========================================
+# 3. Embeddings & Vector Store
+# ==========================================
+langchain-huggingface==0.0.3
+sentence-transformers==3.0.1
+pinecone-client==4.1.1
+
+# ==========================================
+# 4. Document Processing & Ingestion
+# ==========================================
+pypdf==4.2.0
+numpy==1.26.4
+
+# ==========================================
+# 5. AWS Cloud & Infrastructure Integration
+# ==========================================
+boto3==1.34.131
+python-dotenv==1.0.1
+httpx==0.27.0
+
+# ==========================================
+# 6. Observability, Logging & Testing
+# ==========================================
+pytest==8.2.2
+pytest-asyncio==0.23.7
